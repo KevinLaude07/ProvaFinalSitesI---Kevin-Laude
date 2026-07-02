@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    color:white;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff6600;
+}
+
+.plano{
+    min-height:calc(100vh - 80px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:60px 8%;
+}
+
+.plano h2{
+    font-size:clamp(36px,5vw,54px);
+    color:#ff6600;
+    margin-bottom:20px;
+}
+
+.descricao{
+    max-width:700px;
+    color:#d4d4d4;
+    line-height:1.8;
+    font-size:clamp(18px,2vw,21px);
+    margin-bottom:45px;
+}
+
+.card{
+    width:100%;
+    max-width:380px;
+    background:#1d1d1d;
+    border-radius:18px;
+    padding:40px 35px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#ff6600;
+}
+
+.card h3{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.preco{
+    margin-bottom:10px;
+}
+
+.preco span{
+    font-size:64px;
+    color:#ff6600;
+    font-weight:bold;
+}
+
+.periodo{
+    color:#bdbdbd;
+    margin-bottom:35px;
+}
+
+.card ul{
+    list-style:none;
+    text-align:left;
+    margin-bottom:35px;
+}
+
+.card li{
+    margin:16px 0;
+    font-size:18px;
+}
+
+.card button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:40px;
+    background:#00bfff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    transform:scale(1.05);
+}
+
+
+@media(max-width:768px){
+
+.plano{
+padding:50px 6%;
+}
+
+.card{
+max-width:100%;
+}
+
+}
+
+
+@media(max-width:480px){
+
+header h1{
+font-size:28px;
+}
+
+nav{
+gap:15px;
+}
+
+nav a{
+font-size:16px;
+}
+
+.preco span{
+font-size:52px;
+}
+
+.card{
+padding:30px 22px;
+}
+
+}
